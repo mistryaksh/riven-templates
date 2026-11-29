@@ -1,0 +1,20 @@
+{
+  "name": "riven-koa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@koa/router": "^15.7.1",
+    "koa": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/koa": "^3.0.3",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
