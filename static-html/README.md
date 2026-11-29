@@ -4,6 +4,8 @@ A plain HTML and CSS site with no build step, ready to deploy on [Riven Deploy](
 
 [![Deploy on Riven](https://rivendeploy.com/assets/button.svg)](https://app.rivendeploy.com/new?repo=https://github.com/riven-deploy/riven-templates&rootDir=static-html)
 
+After deploying you get a page that says **Deployed on Riven Deploy**.
+
 ## Run locally
 
 Any static file server works. For example:
@@ -44,3 +46,4 @@ riven-logo.svg  Logo
 
 - [Riven Deploy docs](https://rivendeploy.com/docs)
 - [Supported frameworks](https://rivendeploy.com/docs/supported-frameworks)
+- [All Riven templates](https://github.com/riven-deploy/riven-templates)

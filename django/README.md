@@ -8,7 +8,7 @@ After deploying you get a page that says **Deployed on Riven Deploy** at `/` and
 
 ## Run locally
 
-Requires Python 3.13 or newer.
+Requires Python 3.12 or newer.
 
 ```bash
 python -m venv .venv
